@@ -2,22 +2,19 @@
 # This file is distributed under the same license as the Plugins - MultiParcels Shipping For WooCommerce - Stable (latest release) package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-05-14 08:54+0000\n"
+"Project-Id-Version: Plugins - MultiParcels Shipping For WooCommerce - Stable (latest release)\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-05-07 10:41+0000\n"
+"PO-Revision-Date: 2026-08-27 12:24+0300\n"
+"Last-Translator: \n"
+"Language-Team: Lietuvių kalba\n"
+"Language: lt_LT\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n % 10 == 1 && (n % 100 < 11 || n % 100 > "
-"19)) ? 0 : ((n % 10 >= 2 && n % 10 <= 9 && (n % 100 < 11 || n % 100 > 19)) ? "
-"1 : 2);\n"
-"X-Generator: Loco https://localise.biz/\n"
-"Language: lt_LT\n"
-"Project-Id-Version: Plugins - MultiParcels Shipping For WooCommerce - Stable "
-"(latest release)\n"
-"Language-Team: Lietuvių kalba\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-05-07 10:41+0000\n"
-"Last-Translator: \n"
-"X-Loco-Version: 2.6.11; wp-6.9.1"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 1 && (n % 100 < 11 || n % 100 > 19)) ? 0 : ((n % 10 >= 2 && n % 10 <= 9 && (n % 100 < 11 || n % 100 > 19)) ? 1 : 2);\n"
+"X-Generator: Poedit 3.9\n"
+"X-Loco-Version: 2.6.11; wp-6.9.1\n"
 
 #: includes/abstracts/abstract-wc-mp-courier-shipping-method.php:30
 #, php-format
@@ -52,8 +49,7 @@ msgstr "60 min"
 
 #: includes/class-mp-notices.php:160
 msgid "Ability to edit products worth when dispatching orders(customs value)"
-msgstr ""
-"Galimybė keisti produktų vertę kai užsakymas išsiunčimas(mutinės vertė)"
+msgstr "Galimybė keisti produktų vertę kai užsakymas išsiunčimas(mutinės vertė)"
 
 #: includes/class-mp-notices.php:162
 msgid "Ability to remove selected pickup point"
@@ -160,9 +156,7 @@ msgstr "API raktas"
 
 #: includes/abstracts/abstract-wc-mp-shipping-method.php:261
 msgid "Apply minimum order amount rule before coupon discount"
-msgstr ""
-"Taikyti minimalios užsakymo sumos taisyklę prieš paskaičiuoajnt kupono "
-"nuolaidą"
+msgstr "Taikyti minimalios užsakymo sumos taisyklę prieš paskaičiuoajnt kupono nuolaidą"
 
 #: includes/class-mp-admin.php:2444
 msgid "Automatic confirmation"
@@ -209,8 +203,7 @@ msgstr "Privalumai"
 
 #: includes/class-mp-notices.php:163
 msgid "Better support for default &lt;select&gt; and group by city"
-msgstr ""
-"Geresnis standartinio &lt;select&gt; palaikymas kai grupuojama pagal miestą"
+msgstr "Geresnis standartinio &lt;select&gt; palaikymas kai grupuojama pagal miestą"
 
 #: includes/abstracts/abstract-wc-mp-bus-station-shipping-method.php:43
 msgid "Bus station delivery"
@@ -261,12 +254,8 @@ msgid "Change order status to \"Completed\" after dispatching the order"
 msgstr "Pakeisti užsakymo būseną į \"Įvykdytas\" po užsakymo išsiuntimo"
 
 #: includes/class-mp-admin.php:8157
-msgid ""
-"Change order status to \"Completed\" after dispatching the order with COD "
-"service"
-msgstr ""
-"Pakeisti užsakymo būseną į „Įvykdytas“, kai užsakymas išsiunčiamas naudojant "
-"atsiskaitymą grynaisiais pristatymo metu (COD)"
+msgid "Change order status to \"Completed\" after dispatching the order with COD service"
+msgstr "Pakeisti užsakymo būseną į „Įvykdytas“, kai užsakymas išsiunčiamas naudojant atsiskaitymą grynaisiais pristatymo metu (COD)"
 
 #: includes/class-mp-admin.php:2425
 msgid "Checkout"
@@ -493,12 +482,8 @@ msgid "Do not allow free shipping shipping with free shipping coupon"
 msgstr "Neduoti nemokamo pristatymo su nemokamo pristatymo kuponu"
 
 #: includes/class-mp-admin.php:6572
-msgid ""
-"Do not show the pickup points notice if no pickup point is selected on the "
-"checkout page"
-msgstr ""
-"Nerodyti pranešimo apie atsiėmimo punktus, jei atsiskaitymo puslapyje "
-"nepasirinktas joks atsiėmimo punktas"
+msgid "Do not show the pickup points notice if no pickup point is selected on the checkout page"
+msgstr "Nerodyti pranešimo apie atsiėmimo punktus, jei atsiskaitymo puslapyje nepasirinktas joks atsiėmimo punktas"
 
 #: includes/class-multiparcels-service.php:53
 msgid "Do not use warehouse integrations"
@@ -577,8 +562,7 @@ msgstr "Klaidos"
 
 #: includes/class-mp-admin.php:1849
 msgid "Example product code: good-product1,better-product2,the-best-product3"
-msgstr ""
-"Produkto kodo pavyzdys: good-product1,better-product2,the-best-product3"
+msgstr "Produkto kodo pavyzdys: good-product1,better-product2,the-best-product3"
 
 #: includes/class-mp-shippings.php:206
 msgid "Failed"
@@ -712,8 +696,7 @@ msgstr "Paslėpti pristatymo telefono numerį"
 
 #: includes/class-mp-admin.php:597
 msgid "Hide not required fields for \"local pickup\""
-msgstr ""
-"Paslėpti neprivalomus laukus kai klientas pasirenka \"Atsiėmimas vietoje\""
+msgstr "Paslėpti neprivalomus laukus kai klientas pasirenka \"Atsiėmimas vietoje\""
 
 #: includes/class-mp-admin.php:589
 msgid "Hide not required fields when shipping to pickup locations"
@@ -756,12 +739,8 @@ msgid "Identification"
 msgstr "Identifikacija"
 
 #: includes/class-mp-admin.php:7933
-msgid ""
-"If the delimiter is a comma(,) - there would be three products when "
-"dispatching an order and not one"
-msgstr ""
-"Jei skyriklis yra kablelis (,), išsiunčiant užsakymą bus trys produktai, o "
-"ne vienas"
+msgid "If the delimiter is a comma(,) - there would be three products when dispatching an order and not one"
+msgstr "Jei skyriklis yra kablelis (,), išsiunčiant užsakymą bus trys produktai, o ne vienas"
 
 #: includes/shipping/class-wc-mp-shipping-helper.php:840
 msgid "In transit"
@@ -979,8 +958,8 @@ msgstr "Neteisingas formatas"
 
 #: includes/class-mp-admin.php:1179
 #: includes/class-mp-woocommerce-order-shipping.php:2070
-msgid "Not valid or not found"
-msgstr "Neteisingas formatas arba nerastas"
+msgid "Postal code does not match the entered address"
+msgstr "Patikrinkite, ar teisingai įvestas adresas ir pašto kodas."
 
 #: includes/class-mp-admin.php:691
 msgid "Notice"
@@ -1129,8 +1108,7 @@ msgstr "Prašome pasirinkti atsiėmimo vietą."
 
 #: includes/class-mp-admin.php:2128
 msgid "Please update the data to receive the carriers list"
-msgstr ""
-"Prašome rankiniu būdu atlikti atnaujinimą, kad gautumėte kurjerių sąrašą"
+msgstr "Prašome rankiniu būdu atlikti atnaujinimą, kad gautumėte kurjerių sąrašą"
 
 #: multiparcels-shipping-for-woocommerce.php:172
 msgid "Please upgrade your WooCommerce."
@@ -1268,9 +1246,7 @@ msgstr "Išsaugoti"
 
 #: multiparcels-shipping-for-woocommerce.php:260
 msgid "Search by pickup point name, address..."
-msgstr ""
-"\n"
-"Ieškokite pagal atsiėmimo vietos pavadinimą, adresą..."
+msgstr "Ieškokite pagal atsiėmimo vietos pavadinimą, adresą..."
 
 #: multiparcels-shipping-for-woocommerce.php:247
 msgid "Searching..."
@@ -1278,8 +1254,7 @@ msgstr "Ieškoma..."
 
 #: includes/abstracts/abstract-wc-mp-shipping-method.php
 msgid "Select LP Express parcel locker that will be used for storage service."
-msgstr ""
-"Pasirinkite LP Express paštomatą, kuris bus naudojamas saugojimo paslaugai."
+msgstr "Pasirinkite LP Express paštomatą, kuris bus naudojamas saugojimo paslaugai."
 
 #: includes/abstracts/abstract-wc-mp-shipping-method.php
 msgid "Select parcel locker"
@@ -1350,8 +1325,7 @@ msgid "shipment status webhook"
 msgstr "siuntos būsenos webhook’ą"
 
 #: includes/class-mp-admin.php:10924
-msgid ""
-"Shipment statuses will be displayed in your online store for the customer"
+msgid "Shipment statuses will be displayed in your online store for the customer"
 msgstr "Siuntų statusai bus atvaizduojami jūsų el. parduotuvėje kliento"
 
 #: includes/class-mp-amazing-shipping.php:49
@@ -1399,12 +1373,8 @@ msgid "Show Pickup points error"
 msgstr "Klaida rodant atsiėmimo punktus"
 
 #: includes/class-mp-admin.php:6588
-msgid ""
-"Show the pickup points notice if no pickup point is selected on the checkout "
-"page"
-msgstr ""
-"Rodyti pranešimą apie atsiėmimo punktus, jei atsiskaitymo puslapyje "
-"nepasirinktas joks atsiėmimo punktas"
+msgid "Show the pickup points notice if no pickup point is selected on the checkout page"
+msgstr "Rodyti pranešimą apie atsiėmimo punktus, jei atsiskaitymo puslapyje nepasirinktas joks atsiėmimo punktas"
 
 #: includes/class-mp-admin.php:3174
 msgid "shows all terminals and pickup points"
@@ -1513,9 +1483,7 @@ msgstr "Šis mygtukas leidžia sukurti siuntos kopiją tam pačiam užsakymui"
 
 #: includes/class-mp-admin.php:1817
 msgid "This can help find problems faster. Enable and contact support"
-msgstr ""
-"Tai gali padėti surasti problemas greičiau. Įjunkite ir susisiekite su "
-"pagalba"
+msgstr "Tai gali padėti surasti problemas greičiau. Įjunkite ir susisiekite su pagalba"
 
 #: includes/abstracts/abstract-wc-mp-shipping-method.php:153
 msgid "This controls the title which the user sees during checkout."
@@ -1693,12 +1661,8 @@ msgid "You can unsubscribe any time!"
 msgstr "Jūs galite atsisakyti bet kada!"
 
 #: includes/class-mp-admin.php:7917
-msgid ""
-"You can use this feature to split product codes in to different products "
-"when dispatching"
-msgstr ""
-"Šią funkciją galite naudoti produktų kodams padalinti į skirtingus produktus "
-"išsiuntimo metu"
+msgid "You can use this feature to split product codes in to different products when dispatching"
+msgstr "Šią funkciją galite naudoti produktų kodams padalinti į skirtingus produktus išsiuntimo metu"
 
 #: includes/class-mp-woocommerce-order-shipping.php:2073
 msgid "You have reached your plan limit"
@@ -1731,9 +1695,7 @@ msgstr "ZITICITY pristatymas tik į šį miestą"
 msgid "„My account“"
 msgstr "„Mano paskyra“"
 
-
 # Real-time prices admin UI hotfix translations
-
 #: includes/class-mp-admin.php
 msgid "Real-time Prices"
 msgstr "Kainos realiu laiku"
@@ -1942,81 +1904,65 @@ msgstr "Kurjeris (reali kaina)"
 msgid "Live courier price calculated by Noparcels during checkout."
 msgstr "Kurjerio kaina apskaičiuojama realiu laiku atsiskaitymo metu per Noparcels."
 
-
 #: includes/class-mp-admin.php
 msgid "Shipping methods shown at checkout"
 msgstr "Atsiskaityme rodomi pristatymo būdai"
-
 
 #: includes/class-mp-admin.php
 msgid "Show all enabled real-time courier methods"
 msgstr "Rodyti visus įjungtus realios kainos kurjerių būdus"
 
-
 #: includes/class-mp-admin.php
 msgid "Show only the cheapest real-time courier method"
 msgstr "Rodyti tik pigiausią realios kainos kurjerio būdą"
-
 
 #: includes/class-mp-admin.php
 msgid "When only the cheapest method is selected, the plugin checks all enabled real-time couriers and shows only the courier with the lowest returned price."
 msgstr "Pasirinkus rodyti tik pigiausią būdą, įskiepis patikrina visus įjungtus realios kainos kurjerius ir rodo tik kurjerį, kuris grąžino mažiausią kainą."
 
-
 #: includes/class-mp-admin.php
 msgid "Courier prices can change depending on parcel dimensions. FedEx and some other couriers may apply dimensional weight, so larger lightweight parcels may cost more than smaller parcels with the same actual weight."
 msgstr "Kurjerių kainos gali skirtis priklausomai nuo siuntos matmenų. FedEx ir kai kurie kiti kurjeriai gali taikyti tūrinį svorį, todėl didesnių matmenų, bet lengva siunta gali kainuoti daugiau nei mažesnė tokio paties fizinio svorio siunta."
-
 
 #: includes/class-mp-admin.php
 msgid "When a price is not found"
 msgstr "Kai kaina nerandama"
 
-
 #: includes/class-mp-admin.php
 msgid "If a real-time price cannot be calculated, that courier shipping method will not be shown at checkout. The customer will only see shipping methods that returned a valid price."
 msgstr "Jei realios kainos apskaičiuoti nepavyksta, tas kurjerio pristatymo būdas atsiskaityme nebus rodomas. Klientas matys tik tuos pristatymo būdus, kurie grąžino galiojančią kainą."
-
 
 #: includes/class-mp-admin.php
 msgid "Noparcels real-time price request failed."
 msgstr "Nepavyko gauti Noparcels realios kainos."
 
-
 #: includes/class-mp-admin.php
 msgid "No valid real-time price returned."
 msgstr "Negauta galiojanti reali kaina."
-
 
 #: includes/class-mp-admin.php
 msgid "Invalid real-time response."
 msgstr "Netinkamas realios kainos atsakymas."
 
-
 #: includes/class-mp-admin.php
 msgid "No real-time rates returned."
 msgstr "Negauta realių kainų."
-
 
 #: includes/class-mp-admin.php
 msgid "WooCommerce customer data is not available."
 msgstr "WooCommerce kliento duomenys nepasiekiami."
 
-
 #: includes/class-mp-admin.php
 msgid "Customer country is required for real-time prices."
 msgstr "Kainoms realiu laiku būtina kliento šalis."
-
 
 #: includes/class-mp-admin.php
 msgid "Customer address is incomplete."
 msgstr "Kliento adresas neužpildytas iki galo."
 
-
 #: includes/class-mp-admin.php
 msgid "Default sender country is required for real-time prices."
 msgstr "Kainoms realiu laiku būtina numatytojo siuntėjo šalis."
-
 
 #: includes/class-mp-admin.php
 msgid "WooCommerce cart items"

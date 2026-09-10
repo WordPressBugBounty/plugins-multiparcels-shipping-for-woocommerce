@@ -3,17 +3,16 @@ msgstr ""
 "Project-Id-Version: MultiParcels Shipping For WooCommerce\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-27 05:31+0000\n"
-"PO-Revision-Date: 2024-10-31 10:16+0000\n"
+"PO-Revision-Date: 2026-08-27 12:14+0300\n"
 "Last-Translator: \n"
 "Language-Team: Polish\n"
 "Language: pl_PL\n"
-"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10 >= 2 && n%10<=4 "
-"&&(n%100<10||n%100 >= 20)? 1 : 2);\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Loco https://localise.biz/\n"
-"X-Loco-Version: 2.6.8; wp-6.4.3"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10 >= 2 && n%10<=4 &&(n%100<10||n%100 >= 20)? 1 : 2);\n"
+"X-Generator: Poedit 3.9\n"
+"X-Loco-Version: 2.6.8; wp-6.4.3\n"
 
 #: includes/abstracts/abstract-wc-mp-courier-shipping-method.php:30
 #, php-format
@@ -68,8 +67,7 @@ msgstr ""
 
 #: includes/class-mp-notices.php:160
 msgid "Ability to edit products worth when dispatching orders(customs value)"
-msgstr ""
-"Możliwość edycji wartości produktów podczas wysyłki zamówień (wartość celna)"
+msgstr "Możliwość edycji wartości produktów podczas wysyłki zamówień (wartość celna)"
 
 #: includes/class-mp-notices.php:162
 msgid "Ability to remove selected pickup point"
@@ -125,8 +123,7 @@ msgstr "Wszystkie miasta"
 
 #: includes/abstracts/abstract-wc-mp-shipping-method.php:353
 msgid "All cities and only Vilnius, Kaunas, Klaipėda, Alytus in Lithuanian"
-msgstr ""
-"Wszystkie miasta i tylko Wilno, Kowno, Kłajpeda, Alytus w języku litewskim"
+msgstr "Wszystkie miasta i tylko Wilno, Kowno, Kłajpeda, Alytus w języku litewskim"
 
 #: woocommerce/order/mass-shipping.php:5
 msgid "All orders shipped"
@@ -534,8 +531,7 @@ msgstr "Błędy"
 
 #: includes/class-mp-admin.php:1849
 msgid "Example product code: good-product1,better-product2,the-best-product3"
-msgstr ""
-"Przykładowy kod produktu: dobry-produkt1,lepszy-produkt2,najlepszy-produkt3"
+msgstr "Przykładowy kod produktu: dobry-produkt1,lepszy-produkt2,najlepszy-produkt3"
 
 #: includes/class-mp-amazing-shipping.php:323
 msgid "Failed shipments"
@@ -900,8 +896,8 @@ msgstr "Nie prawidłowy"
 
 #: includes/class-mp-admin.php:1179
 #: includes/class-mp-woocommerce-order-shipping.php:2070
-msgid "Not valid or not found"
-msgstr "Nie prawidłowy albo nie znaleziony"
+msgid "Postal code does not match the entered address"
+msgstr "Sprawdź, czy adres i kod pocztowy zostały wpisane poprawnie."
 
 #: includes/class-mp-admin.php:691
 msgid "Notice"
@@ -1368,19 +1364,15 @@ msgstr "Terminale/Punkty Odbioru"
 
 #: includes/class-mp-woocommerce-order-shipping.php:309
 msgid "This allows to create a dublicate shipment for the same order"
-msgstr ""
-"Pozwala to na utworzenie duplikatu przesyłki dla tego samego zamówienia"
+msgstr "Pozwala to na utworzenie duplikatu przesyłki dla tego samego zamówienia"
 
 #: includes/class-mp-admin.php:1817
 msgid "This can help find problems faster. Enable and contact support"
-msgstr ""
-"Może to pomóc w szybszym znajdowaniu problemów. Włącz i skontaktuj się z "
-"pomocą techniczną"
+msgstr "Może to pomóc w szybszym znajdowaniu problemów. Włącz i skontaktuj się z pomocą techniczną"
 
 #: includes/abstracts/abstract-wc-mp-shipping-method.php:153
 msgid "This controls the title which the user sees during checkout."
-msgstr ""
-"Kontroluje tytuł, który użytkownik widzi podczas realizacji transakcji."
+msgstr "Kontroluje tytuł, który użytkownik widzi podczas realizacji transakcji."
 
 #: includes/class-mp-admin.php:1184
 #: includes/class-mp-woocommerce-order-shipping.php:2077
@@ -1394,8 +1386,7 @@ msgstr "Ta wtyczka wymaga co najmniej wersji WooCommerce 3.0.0."
 #: includes/shipping/class-wc-mp-shipping-helper.php:336
 #, php-format
 msgid "This shipping method is not allowed to your city. Allowed city: %s"
-msgstr ""
-"Ta metoda wysyłki nie jest dozwolona w Twoim mieście. Dozwolone miasto: %s"
+msgstr "Ta metoda wysyłki nie jest dozwolona w Twoim mieście. Dozwolone miasto: %s"
 
 #: includes/class-mp-woocommerce-order-shipping.php:2084
 msgid "This value has already been used"
