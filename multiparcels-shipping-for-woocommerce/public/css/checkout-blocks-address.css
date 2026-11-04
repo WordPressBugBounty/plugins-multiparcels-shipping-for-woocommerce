@@ -1,0 +1,11 @@
+/* MultiParcels: applies to both delivery/shipping and separate billing address
+   forms in WooCommerce Checkout Blocks. Only active for a pickup rate. */
+body.mp-blocks-hide-pickup-address .wp-block-woocommerce-checkout .wc-block-components-address-form__address_1,
+body.mp-blocks-hide-pickup-address .wp-block-woocommerce-checkout .wc-block-components-address-form__address_2,
+body.mp-blocks-hide-pickup-address .wp-block-woocommerce-checkout .wc-block-components-address-form__address_2-toggle,
+body.mp-blocks-hide-pickup-address .wp-block-woocommerce-checkout .wc-block-components-address-form__address_2-hidden-input,
+body.mp-blocks-hide-pickup-address .wp-block-woocommerce-checkout .wc-block-components-address-form__city,
+body.mp-blocks-hide-pickup-address .wp-block-woocommerce-checkout .wc-block-components-address-form__state,
+body.mp-blocks-hide-pickup-address .wp-block-woocommerce-checkout .wc-block-components-address-form__postcode {
+    display: none !important;
+}
