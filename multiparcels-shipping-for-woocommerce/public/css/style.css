@@ -1,1 +1,132 @@
-#mp-gmap {    height: 200px;}.mp-selected-pickup-point-info {    padding: 10px 0;}#mp-wc-pickup-point-shipping.multiparcels-loading {    opacity: 0.25;}.multiparcels-door-code-invisible {    display: none !important;}#preferred_delivery_time_field {    display: none !important;}#mp-wc-pickup-point-shipping > div {    float: none !important;}.wfacp_page #mp-wc-pickup-point-shipping .select2-selection--single {    height: auto;}.wfacp_page #mp-wc-pickup-point-shipping .select2-selection__rendered {    padding-top: 14px;}.wfacp_page span.multiparcels-grid-display-text {    padding-left: 25px !important;}.select2-search__field[aria-owns="select2-mp-wc-pickup-point-shipping-select-results"]::-webkit-input-placeholder {    font-size: 100%;}.select2-search__field[aria-owns="select2-mp-wc-pickup-point-shipping-select-results"]::-moz-placeholder {    font-size: 100%;}.select2-search__field[aria-owns="select2-mp-wc-pickup-point-shipping-select-results"]:-ms-input-placeholder {    font-size: 100%;}.select2-search__field[aria-owns="select2-mp-wc-pickup-point-shipping-select-results"]::-ms-input-placeholder {    font-size: 100%;}.select2-search__field[aria-owns="select2-mp-wc-pickup-point-shipping-select-results"]::placeholder {    font-size: 100%;}/* Carrier logos alignment - grid view only */.multiparcels-carrier-icon-image-holder img.multiparcels_carrier_icon {    max-width: 100px;    max-height: 32px;    width: auto;    height: auto;    object-fit: contain;}@media only screen and (max-width: 767px) {    .wc-block-checkout:has(#mp-wc-pickup-point-shipping-select-block),    .wc-block-components-checkout-step:has(#mp-wc-pickup-point-shipping-select-block),    .wc-block-components-checkout-step__container:has(#mp-wc-pickup-point-shipping-select-block) {        min-width: 0;        max-width: 100%;        box-sizing: border-box;    }}
+#mp-gmap {
+
+    height: 200px;
+
+}
+
+
+
+.mp-selected-pickup-point-info {
+
+    padding: 10px 0;
+
+}
+
+
+
+#mp-wc-pickup-point-shipping.multiparcels-loading {
+
+    opacity: 0.25;
+
+}
+
+
+
+.multiparcels-door-code-invisible {
+
+    display: none !important;
+
+}
+
+
+
+#preferred_delivery_time_field {
+
+    display: none !important;
+
+}
+
+
+
+#mp-wc-pickup-point-shipping > div {
+
+    float: none !important;
+
+}
+
+
+
+.wfacp_page #mp-wc-pickup-point-shipping .select2-selection--single {
+
+    height: auto;
+
+}
+
+
+
+.wfacp_page #mp-wc-pickup-point-shipping .select2-selection__rendered {
+
+    padding-top: 14px;
+
+}
+
+
+
+.wfacp_page span.multiparcels-grid-display-text {
+
+    padding-left: 25px !important;
+
+}
+
+
+
+.select2-search__field[aria-owns="select2-mp-wc-pickup-point-shipping-select-results"]::-webkit-input-placeholder {
+
+    font-size: 100%;
+
+}
+
+.select2-search__field[aria-owns="select2-mp-wc-pickup-point-shipping-select-results"]::-moz-placeholder {
+
+    font-size: 100%;
+
+}
+
+.select2-search__field[aria-owns="select2-mp-wc-pickup-point-shipping-select-results"]:-ms-input-placeholder {
+
+    font-size: 100%;
+
+}
+
+.select2-search__field[aria-owns="select2-mp-wc-pickup-point-shipping-select-results"]::-ms-input-placeholder {
+
+    font-size: 100%;
+
+}
+
+.select2-search__field[aria-owns="select2-mp-wc-pickup-point-shipping-select-results"]::placeholder {
+
+    font-size: 100%;
+
+}
+
+/* Carrier logos alignment - grid view only */
+.multiparcels-carrier-icon-image-holder img.multiparcels_carrier_icon {
+    max-width: 100px;
+    max-height: 32px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+}
+
+@media only screen and (max-width: 767px) {
+    .wc-block-checkout:has(#mp-wc-pickup-point-shipping-select-block),
+    .wc-block-components-checkout-step:has(#mp-wc-pickup-point-shipping-select-block),
+    .wc-block-components-checkout-step__container:has(#mp-wc-pickup-point-shipping-select-block) {
+        min-width: 0;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+/* Pickup point selector - prevent horizontal overflow */
+#mp-wc-pickup-point-shipping,
+#mp-wc-pickup-point-shipping-block,
+#mp-wc-pickup-point-shipping .form-row,
+#mp-wc-pickup-point-shipping-block .form-row,
+#mp-wc-pickup-point-shipping .select2-container,
+#mp-wc-pickup-point-shipping-block .select2-container {
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+}
